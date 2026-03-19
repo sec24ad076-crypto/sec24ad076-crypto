@@ -1,16 +1,29 @@
-## Hi there 👋
+# 👋 Hi, I'm [Your Name]
 
-<!--
-**sec24ad076-crypto/sec24ad076-crypto** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Student | 💻 Python Developer | 📊 Data Enthusiast  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+- 🔭 I’m currently working on: Data Analysis projects  
+- 🌱 I’m learning: Machine Learning & Statistics  
+- 👯 I’m looking to collaborate on: Open-source projects  
+- 📫 How to reach me: your@email.com  
+
+---
+
+## 🛠️ Skills
+- Python 🐍  
+- Pandas & NumPy  
+- Data Visualization 📊  
+- Git & GitHub  
+
+---
+
+## 📈 GitHub Stats
+![Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=radical)
+
+---
+
+## 🔥 Fun Fact
+I love solving problems with data 😄
