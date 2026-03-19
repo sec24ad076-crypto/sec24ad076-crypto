@@ -1,4 +1,4 @@
-# 👋 Hi, I'm [Your Name]
+# 👋 Hi, I'm [Aathish]
 
 🎓 Student | 💻 Python Developer | 📊 Data Enthusiast  
 
@@ -8,7 +8,7 @@
 - 🔭 I’m currently working on: Data Analysis projects  
 - 🌱 I’m learning: Machine Learning & Statistics  
 - 👯 I’m looking to collaborate on: Open-source projects  
-- 📫 How to reach me: your@email.com  
+- 📫 How to reach me: aathish0225@gmail.com  
 
 ---
 
@@ -20,8 +20,6 @@
 
 ---
 
-## 📈 GitHub Stats
-![Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=radical)
 
 ---
 
